@@ -5,4 +5,4 @@
 
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_a21s.mk
+    $(LOCAL_DIR)/lineage_m12.mk

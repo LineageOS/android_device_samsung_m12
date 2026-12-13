@@ -10,17 +10,17 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
-    'vendor/samsung/a21s-common',
+    'vendor/samsung/m12-common',
 ]
 
 module = ExtractUtilsModule(
-    'a21s',
+    'm12',
     'samsung',
     namespace_imports=namespace_imports,
 )
 
 if __name__ == '__main__':
     utils = ExtractUtils.device_with_common(
-        module, 'a21s-common', module.vendor
+        module, 'm12-common', module.vendor
     )
     utils.run()
