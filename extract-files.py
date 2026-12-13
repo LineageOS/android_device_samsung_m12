@@ -17,6 +17,7 @@ module = ExtractUtilsModule(
     'm12',
     'samsung',
     namespace_imports=namespace_imports,
+    skip_main_proprietary_file=True,
 )
 
 if __name__ == '__main__':
